@@ -21,7 +21,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 const arrowBtns = document.querySelectorAll('.arrow-btn');
 const cardBtns = document.querySelectorAll('.card');
-const hasGsap = typeof window.gsap !== 'undefined';
+const hasGsap = typeof gsap !== 'undefined';
 let currentCard = 2;
 let dir = 1;
 
@@ -109,4 +109,3 @@ function moveCards(dur = 0) {
 }
 
 console.log("Portfolio loaded");
-
